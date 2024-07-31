@@ -28,6 +28,7 @@ Below I have made a simple and quick guide to modify the fog in-game in real tim
 
 ### Step 1:
 Run your Beatsaber map, and open RUE with the G key. At the top of the Object Browser, search for `Environment`, and hit enter. There should be at least one result; click on the gameObject that just says `Environment`. You know its the correct object if it has `BloomFogEnvironment` in the **components** section.
+![image](https://github.com/user-attachments/assets/1fb506c4-aa2f-4232-8fa7-efa312c564ab)
 
-
-### _Finish when possible._
+### Step 2:
+Open the `BloomFogEnvironment` component in the inspector by left clicking on it. Next, find the `BloomFogEnvironmentParams` member with the name **"_fogParams"** and click on it to inspect. This will lead you to the tab that holds all 4 of the fog parameters of the Environment. Change these by typing new values. To apply them, simply hit enter or click somewhere else in the inspector tab.
