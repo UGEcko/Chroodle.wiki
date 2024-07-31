@@ -82,11 +82,15 @@ The Anatomy of the Inspector:
 ![Inspector_img](https://github.com/user-attachments/assets/cc93e8e0-1d6d-4906-a689-a1e1fc203d2c)
 
 
-Starting off with the `Red` Section. This section holds all of the filters of everything that is listed in the view. You may have noticed there is another textbox, aswell as some checkboxes. These checkboxes are pretty irrelevant to any chroma/noodle. However, the `Only Declared` checkbox may help you filter out likely useless properties to find more important properties. The only other filter checkmark that *may* have significance is `Fields`, an example of a field is shown below: 
+Starting off with the `Red` Section. This section holds all of the filters of everything that is listed in the view. You may have noticed there is another textbox, aswell as some checkboxes. These checkboxes are pretty irrelevant to any chroma/noodle. However, the `Only Declared` checkbox may help you filter out likely useless properties to find more important properties.
+
+The only other filter checkmark that *may* have significance is `Fields`, an example of a field is shown below: 
 
 <hr>
 
-Moving on to the `Green` Section. The lighter area is your tabs, which represent different GameObjects/components, or you can chose to send members to another tab. This is good for organization if you are managing more than one object. The darker area is your active member list. Think of the tabs being the parent object, and these being the children. If a tab is a GameObject and you are modifying a component, that component will be in this list. As you go deeper into the member, it will provide a "path" with buttons. Currently selected tabs/members are shaded blue.
+Moving on to the `Green` Section. The lighter area is your tabs, which represent different GameObjects/components, or you can chose to send members to another tab. This is good for organization if you are managing more than one object. The darker area is your active member list. Think of the tabs being the parent object, and these being the children.
+
+If a tab is a GameObject and you are modifying a component, that component will be in this list. As you go deeper into the member, it will provide a "path" with buttons. Currently selected tabs/members are shaded blue.
 
 <hr>
 
@@ -102,7 +106,9 @@ Is equivalent to:
 bool active = true;
 ```
 
-Lastly, member names that may appear as buttons are `fields`. Click these to **inspect** their properties. One example of a useful field is `_bloomFog`:
+Lastly, member names that may appear as buttons are `fields`. Click these to **inspect** their properties. 
+
+One example of a useful field is `_bloomFog`:
 ![image](https://github.com/user-attachments/assets/77db54a7-d87b-47bd-ab18-44a385b5f516)
 
 (The `_bloomFog` field lets you modify the fog properties in-game).
