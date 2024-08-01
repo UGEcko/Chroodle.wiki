@@ -79,7 +79,7 @@ If you are making a singular object, it may be your best interest to just direct
 }
 ```
 
-Unfortunately, you cannot use any 3rd party shaders, however one of the provided ones should surely do the trick.
+Unfortunately, you cannot use any 3rd party shaders, however one of the provided shaders should surely do the trick.
 
 Provided Shaders:
 - Standard
