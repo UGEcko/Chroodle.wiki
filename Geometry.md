@@ -1,6 +1,6 @@
 # Geometry
 
-If you are looking for shader/keyword charts, go [here](REPLACE THIS WHEN YOU MAKE PAGE FOR SHADER SHIT).
+If you are looking for shader/keyword charts, go [here](https://github.com/UGEcko/Chroodle/wiki/Geometry-Reference-Table).
 
 This page is for general information about Heck Geometry in BeatSaber.
 
