@@ -1,7 +1,7 @@
 # Runtime Unity Editor 
 Runtime Unity Editor (Commonly referred to as RUE) is essentially [Unity Explorer](https://github.com/sinai-dev/UnityExplorer), but ported over to be supported by BSIPA. 
 
-RUE can be used to interact with the base game of BeatSaber.
+RUE can be used to interact with objects in the current scene, like a hierarchy.
 
 Here are some of the features of RUE that will be covered:
 - Modifying GameObject transform
@@ -34,7 +34,7 @@ Our main focus currently is the UI at the bottom. This shows all of our modules 
 
 You may also notice two buttons. One being a `>` symbol, and another being a pause symbol. The `>` button will reset the time to default (being `1.00`), and the pause button will simply change the time to 0 (Pausing time). However, you cant click the pause button again, instead, hit the `>` button to reset Time back to 1.
 
-**One thing to note is that `Time` will NOT change the time of songs, or maps.**
+**One thing to note is that `Time` will NOT change the speed of songs/maps.**
 
 
 ## Modules
