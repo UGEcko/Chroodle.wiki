@@ -59,3 +59,34 @@ Below are some definitions and examples for the 5 different lookup methods using
 
 <hr>
 
+## Components
+Ever wonder how lights get their IDs and Types.. or how some lights may have more or less bloom than others, or even how fog is controlled? Components are all behind it! (Components are fairly limited at this time to 3 components listed on the [Heck wiki](https://github.com/Aeroluna/Heck/wiki/Environment#components). We will go through and explain all 3).
+
+If components specifically in Beatsaber seem confusing to you right now, think about components as branches of a Gameobject, and that branch contains values that control an aspect of the Gameobject in some way. For example, the `BloomFogEnvironment` component located only on the `Environment` parent Gameobject contains values that control the environment's fog (Attenuation, Height, StartY, and Offset). 
+
+As said before, the components that you are able to modify is limited to 3. Those being:
+- **BloomFogEnvironment** : The component located on the Environment and only the Environment object that controls the fog properties.
+- **ILightWithId** : The component that defines the LightID and Type of the light for lights used for lighting events.
+- **TubeBloomPrePassLight** : The component that lets you multiply the `colorAlpha`, and `bloomFogIntensity` properties of a light (The visibility of the lightbox, and the bloom intensity of the laser/light).
+
+(THESE COMPONENTS ARE NOT LIMITED TO ENVIRONMENT OBJECTS LIKE LASERS. COMPONENTS LIKE `ILightWithId` CAN BE ADDED TO GEOMETRY WITH LIGHT SHADERS ASWELL.)
+
+Example: A duplicated laser with ID 100 and type 3, with a bloom multiplier of 3.
+```json
+{
+  "id": "LaserIDUsingExactLookup",
+  "duplicate" : 1,
+  "lookupMethod": "Exact",
+  "components": {
+    "ILightWithId": {
+      "lightID" : 100,
+      "type": 3
+    },
+    "TubeBloomPrePassLight" : {
+      "bloomFogIntensityMultiplier": 3
+    }
+  }
+}
+```
+
+Ever want to animate the fog attenuation? Or do you want to slowly increase a lasers colorAlphaMultiplier over time? You can do that by animating components using the [AnimateComponent](https://github.com/Aeroluna/Heck/wiki/Animation#animatecomponent) custom event (Only requires chroma!)
