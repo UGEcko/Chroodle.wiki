@@ -5,7 +5,7 @@ SongDataChanger is a super helpful CM Plugin (Works with V0.10) that lets you ex
 
 ## Installation
 1) Download and install the Song Data Changer plugin to chromapper ( [Link](https://github.com/rynan4818/ChroMapper-SongDataChanger/releases/tag/v0.1.0) )
-2) Download the fixed rar file containing the Demucs fancy stuff to a directory (That isn't Desktop, and doesn't contain multi-byte characters. Ex: Japanese)
+2) Download the [fixed rar file](https://drive.google.com/file/d/1R3PZx5I_KFuQQT_jOAmzcCEz-EHStuTX/view?usp=sharing) containing the Demucs fancy stuff to a directory (That isn't Desktop, and doesn't contain multi-byte characters. Ex: Japanese)
 3) In the Demucs folder, open the `python-3.9.13-embed-amd64` folder, and in the address bar type in `cmd` to open the terminal. This opens the terminal in the `python-3.9.13-embed-amd64` folder.
 4) If you do *not* have a GPU, please type in ``FixedInstallCPU.BAT``. If you DO have a GPU; ``FixedInstallCUDA.BAT``. Wait for this to be installed. This may take a while (Especially if you're downloading the CPU version). After installation, you can move on to using this in the Plugin.
 
