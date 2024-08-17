@@ -1,5 +1,6 @@
 # Song Data Changer (W/ Demucs)
 SongDataChanger is a super helpful CM Plugin (Works with V0.10) that lets you extract stems (Vocals,Drums,Bass, etc..) and changes it while in the editor (And a couple other features, but this is specific to the Demucs feature).
+
 (NOTE: THIS IS NOT MY PLUGIN. IVE MADE THIS PAGE TO FIX SOME OF THE ISSUES IVE EXPERIENCED WITH THE INSTALLATION PROCESS, AND TO PROVIDE HELPFUL INFO.)
 
 ## Installation
@@ -22,6 +23,9 @@ SongDataChanger is a super helpful CM Plugin (Works with V0.10) that lets you ex
 **Info**: For clarification, this page was created because I noticed when installing the program, it threw many errors. I then found out running everything the batch file ran in the terminal worked as well, so I just stripped everything that "broke" the installer, and now you just open the folder the batch file originally ran on. 
 
 Original links: 
+
 [Plugin](https://github.com/rynan4818/ChroMapper-SongDataChanger)
+
 [Demucs Drive](https://drive.google.com/drive/u/0/folders/1bm_OMCmlPIrX1vOgWgVwGNfBB4HrXUnA)
+
 [Demucs Instructions](https://docs.google.com/document/d/1WJGp74iTi1As-y6DhNzT3WCau2fgs5NKAsuX6NORFxc/edit)
