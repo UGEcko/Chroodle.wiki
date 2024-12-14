@@ -1,11 +1,12 @@
 # Song Data Changer (W/ Demucs)
+(UPDATE: Try using the provided demucs rar first before downloading the fixed one, if it doesnt work, check step 2.)
 SongDataChanger is a super helpful CM Plugin (Works with V0.10) that lets you extract stems (Vocals,Drums,Bass, etc..) and changes it while in the editor (And a couple other features, but this is specific to the Demucs feature).
 
 (NOTE: THIS IS NOT MY PLUGIN. IVE MADE THIS PAGE TO FIX SOME OF THE ISSUES IVE EXPERIENCED WITH THE INSTALLATION PROCESS, AND TO PROVIDE HELPFUL INFO.)
 
 ## Installation
 1) Download and install the Song Data Changer plugin to chromapper ( [Link](https://github.com/rynan4818/ChroMapper-SongDataChanger/releases/tag/v0.1.0) )
-2) Download the [fixed rar file](https://drive.google.com/file/d/1R3PZx5I_KFuQQT_jOAmzcCEz-EHStuTX/view?usp=sharing) containing the Demucs fancy stuff to a directory (That isn't Desktop, and doesn't contain multi-byte characters. Ex: Japanese)
+2) Download the [fixed rar file](https://drive.google.com/file/d/1R3PZx5I_KFuQQT_jOAmzcCEz-EHStuTX/view?usp=sharing) containing the Demucs fancy stuff to a directory (That isn't Desktop, and doesn't contain multi-byte characters. Ex: Japanese Characters)
 3) In the Demucs folder, open the `python-3.9.13-embed-amd64` folder, and in the address bar type in `cmd` to open the terminal. This opens the terminal in the `python-3.9.13-embed-amd64` folder.
 4) If you do *not* have a GPU, please type in ``FixedInstallCPU.BAT``. If you DO have a GPU; ``FixedInstallCUDA.BAT``. Wait for this to be installed. This may take a while (Especially if you're downloading the CPU version). After installation, you can move on to using this in the Plugin.
 
