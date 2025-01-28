@@ -46,7 +46,10 @@ This example finds the object that ID ```^.*\\[\\d*[13579]\\]BigTrackLaneRing\\(
 ## Lookup Methods
 Lookup Methods are methods of finding an ID in a string of every single ID for the environment. [(Chroma logs are a great way to represent this process)](https://github.com/UGEcko/Chroodle/blob/main/ChromaLogs/1.29.1/V2/BTSEnvironment.log).
 
-Below are some definitions and examples for the 5 different lookup methods using this ID: ``GameCore.[7]PairLaserTrackLaneRing(Clone).[5]RotatingLasersPair`` 
+Below are some definitions and examples for the 5 different lookup methods using this ID: 
+<br>
+``GameCore.[7]PairLaserTrackLaneRing(Clone).[5]RotatingLasersPair`` 
+
 - **Regex (Regular/Rational Expression)**: This method utilizes many different symbols like `$`,`*`,`\`, and more to locate patterns in the chroma logs to find what you're looking for. This has some advantages like being more future-proof compared to methods like `Exact`, and finding more than one ID at a time. You may use websites like https://regex101.com to cook up some regular expressions for IDs. | ``7]PairLaserTrackLaneRing\(Clone\).\[5]RotatingLasersPair$``
 
 - **Exact**: This method behaves like the name states. Type in the exact ID to find the object. | ``GameCore.[7]PairLaserTrackLaneRing(Clone).[5]RotatingLasersPair``
