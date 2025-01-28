@@ -44,7 +44,7 @@ The environment array in the difficulty file contains all environment enhancemen
 This example finds the object that ID ```^.*\\[\\d*[13579]\\]BigTrackLaneRing\\(Clone\\)$``` represents using Regex, and sets its scale on all axis by 0.1.
 
 ## Lookup Methods
-Lookup Methods are methods of finding an ID in a string of every single ID for the environment. [(Chroma logs are a great way to represent this process)](https://github.com/UGEcko/Chroodle/blob/main/ChromaLogs/1.29.1/BTSEnvironment.log).
+Lookup Methods are methods of finding an ID in a string of every single ID for the environment. [(Chroma logs are a great way to represent this process)](https://github.com/UGEcko/Chroodle/blob/main/ChromaLogs/1.29.1/V2/BTSEnvironment.log).
 
 Below are some definitions and examples for the 5 different lookup methods using this ID: ``GameCore.[7]PairLaserTrackLaneRing(Clone).[5]RotatingLasersPair`` 
 - **Regex (Regular/Rational Expression)**: This method utilizes many different symbols like `$`,`*`,`\`, and more to locate patterns in the chroma logs to find what you're looking for. This has some advantages like being more future-proof compared to methods like `Exact`, and finding more than one ID at a time. You may use websites like https://regex101.com to cook up some regular expressions for IDs. | ``7]PairLaserTrackLaneRing\(Clone\).\[5]RotatingLasersPair$``
