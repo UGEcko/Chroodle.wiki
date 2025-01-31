@@ -8,4 +8,4 @@
 > [Reference Table](https://github.com/UGEcko/Chroodle/wiki/Geometry-Reference-Table)
 
 
-[Runtime Unity Editor(RUE)](https://github.com/UGEcko/Chroodle/wiki/Runtime-Unity-Editor-(RUE))
+[Runtime Unity Editor (RUE)](https://github.com/UGEcko/Chroodle/wiki/Runtime-Unity-Editor-(RUE))
