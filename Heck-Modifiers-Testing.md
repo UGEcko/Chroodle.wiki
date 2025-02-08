@@ -33,113 +33,112 @@ ex:
 
 Player Transform
 - `baseHeadPosition` : Vector3 <br>
-  Returns the players HMD position (World Space)
+  Returns the players HMD Position (World Space)
 
 - `baseHeadLocalPosition` : Vector3 <br>
-  Returns the players HMD position in (Local Space)
+  Returns the players HMD Position in (Local Space)
 
 - `baseHeadRotation` : Vector3 <br>
-  Returns the players HMD world rotation (pivots from HMD)
+  Returns the players HMD World Rotation (Pivots from HMD)
 
 - `baseHeadLocalRotation` : Vector3 <br>
-  Returns the players HMD local rotation
+  Returns the players HMD Local Rotation
 
 - `baseHeadLocalScale` : Vector3 <br>
-  Returns the players HMD local scale
+  Returns the players HMD Local Scale
 
 - `baseLeftHandPosition` : Vector3 <br>
-  Returns the Left Saber position
+  Returns the Left Saber Position
 
 - `baseLeftHandLocalPosition` : Vector3 <br>
-  Returns the Left Saber local position
+  Returns the Left Saber Local Position
 
 - `baseLeftHandRotation` : Vector3 <br>
-  Returns the Left Saber rotation
+  Returns the Left Saber Rotation
 
 - `baseLeftHandLocalRotation` : Vector3 <br>
-  Returns the Left Saber local rotation
+  Returns the Left Saber Local Rotation
 
 - `baseLeftHandLocalScale` : Vector3 <br>
-  Returns the Left Saber scale
+  Returns the Left Saber Scale
 
 - `baseRightHandPosition` : Vector3 <br>
-  Returns the Right Saber position
+  Returns the Right Saber Position
 
 - `baseRightHandLocalPosition` : Vector3 <br>
-  Returns the Right Saber local position
+  Returns the Right Saber Local Position
 
 - `baseRightHandRotation` : Vector3 <br>
-  Returns the Right Saber rotation
+  Returns the Right Saber Rotation
 
 - `baseRightHandLocalRotation` : Vector3 <br>
-  Returns the Right Saber local rotation
+  Returns the Right Saber Local Rotation
 
 - `baseRightHandLocalScale` : Vector3 <br>
-  Returns the Right Saber scale
+  Returns the Right Saber Scale
 
 
 Color
-- `baseNote0Color` : Vector3
+- `baseNote0Color` : Vector3 (RGB)<br>
+  Returns the Left Note Color
 
-  Returns the Left Note RGB Color
-- `baseNote1Color` : Vector3
+- `baseNote1Color` : Vector3 (RGB)<br>
+  Returns the Right Note Color
 
-  Returns the Right Note RGB Color
-- `baseObstaclesColor` : Vector3
+- `baseObstaclesColor` : Vector3 (RGB)<br>
+  Returns the Walls Color
 
-  Returns the Walls RGB Color
-- `baseSaberAColor` : Vector3
+- `baseSaberAColor` : Vector3 (RGB)<br>
+  Returns the Left Saber Color
 
-  Returns the Left Saber RGB Color
-- `baseSaberBColor` : Vector3
+- `baseSaberBColor` : Vector3 (RGB)<br>
+  Returns the Right Saber Color
 
-  Returns the Right Saber RGB Color
-- `baseEnvironmentColor0` : Vector3
+- `baseEnvironmentColor0` : Vector3 (RGB)<br>
+  Returns the Left Laser Color
 
-  Returns the Left Laser RGB Color
-- `baseEnvironmentColor1` : Vector3
+- `baseEnvironmentColor1` : Vector3 (RGB)<br>
+  Returns the Right Lase Color
 
-  Returns the Right Laser RGB Color
-- `baseEnvironmentColor0Boost` : Vector3
+- `baseEnvironmentColor0Boost` : Vector3 (RGB)<br>
+  Returns the Left Laser Boost Color
 
-  Returns the Left Laser Boost RGB Color
-- `baseEnvironmentColor1Boost` : Vector3
+- `baseEnvironmentColor1Boost` : Vector3 (RGB)<br>
+  Returns the Right Laser Boost Color
 
-  Returns the Right Laser Boost RGB Color
-- `baseEnvironmentColorWBoost` : Vector3
+- `baseEnvironmentColorWBoost` : Vector3 (RGB)<br>
+  Returns the White Laser Boost Color
 
-  Returns the White Laser Boost RGB Color
 
-Scoring
-- `baseCombo` : Int
-
+Scoring (Floats are 4 point precision)
+- `baseCombo` : Int <br>
   Returns the players combo
-- `baseMultipliedScore` : Int 
-
+  
+- `baseMultipliedScore` : Int <br>
   Returns the players score. As the score can be unlimited, this isnt normalized to 0-1. Ex: A score of 1,000,000 will return 1,000,000. Doesnt factor misses
-- `baseImmediateMaxPossibleMultipliedScore` : Int
 
+- `baseImmediateMaxPossibleMultipliedScore` : Int <br>
   Returns the players max possible score which factors misses
-- `baseModifiedScore` : Int
 
+- `baseModifiedScore` : Int <br>
   Same as baseMultipliedScore, but factors misses
-- `baseImmediateMaxPossibleModifiedScore` : Int
 
+- `baseImmediateMaxPossibleModifiedScore` : Int <br>
   Returns the players max possible score which doesnt factor misses
-- `baseRelativeScore` : Float (0-1 | 4 point precision)
 
-  Returns the players score percentage (ex: 95% returns 0.95xx)
-- `baseMultiplier` : Int (1,2,4,8)
+- `baseRelativeScore` : Float <br>
+  Returns the players score percentage (ex: 95% returns 0.95) (0-1)
 
-  Returns the players multiplier 
-- `baseEnergy` : Float (0-1)
+- `baseMultiplier` : Int <br>
+  Returns the players multiplier (1,2,4,8)
 
-  Returns the players energy 
-- `baseSongTime` : Float (4 point precision)
+- `baseEnergy` : Float <br>
+  Returns the players energy (0-1)
 
+- `baseSongTime` : Float <br>
   Returns the current time in the map (in seconds)
-- `baseSongLength` : Float (4 point precision)
 
+- `baseSongLength` : Float <br>
   Returns the song length (in seconds)
 
 
@@ -154,16 +153,16 @@ Where `"baseHeadLocalPosition"` = `[0, 1, 2]`
 
 As you can see, `baseHeadLocalPosition.zyx` references the `zyx` components of `baseHeadLocalPosition`, mirroring the X and Z values
 
-You can also do this with color:
+You can also do this with color (Still uses .xyzw for RGBA):
 
 Where `"baseSaberAColor"` = `[0.1, 0.2, 0.3, 0.4]`
 
-`"baseSaberAColor.bagr"` = `[0.3, 0.4, 0.2 ,0.1]`
+`"baseSaberAColor.zwyx"` = `[0.3, 0.4, 0.2 ,0.1]`
 
-In this example, `"baseSaberAColor.bagr"` references `"baseSaberAColor"` and rearranges `"baseSaberAColor"` components. (".rgba" -> ".bagr")
+In this example, `"baseSaberAColor.zwyx"` references `"baseSaberAColor"` and rearranges `"baseSaberAColor"` components. (".xyzw" -> ".zwyx" OR "rgba" -> "bagr")
 
 
-Even modifiers that are only floats can be used with swizzling, as Heck stores these variables as float arrays! However, because they are only 1-length arrays; y and z are NOT valid... It must be x.
+Even modifiers that are only floats can be used with swizzling, as Heck stores all of those as float arrays! However, because they are only 1-length arrays; y and z are NOT valid... It must be x.
 
 
 ## Smoothing
