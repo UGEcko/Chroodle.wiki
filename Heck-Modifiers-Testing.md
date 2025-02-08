@@ -33,16 +33,16 @@ ex:
 
 ### Player Transform
 - `baseHeadPosition` : Vector3 <br>
-  The players HMD Position (World Space)
+  The players HMD Position
 
 - `baseHeadLocalPosition` : Vector3 <br>
-  The players HMD Position in (Local Space)
+  The players HMD Position in (Dont use)
 
 - `baseHeadRotation` : Vector3 <br>
-  The players HMD World Rotation (Pivots from HMD)
+  The players HMD World Rotation
 
 - `baseHeadLocalRotation` : Vector3 <br>
-  The players HMD Local Rotation
+  The players HMD Local Rotation (Dont use)
 
 - `baseHeadLocalScale` : Vector3 <br>
   The players HMD Local Scale
@@ -51,13 +51,13 @@ ex:
   The Left Saber Position
 
 - `baseLeftHandLocalPosition` : Vector3 <br>
-  The Left Saber Local Position
+  The Left Saber Local Position (Dont use)
 
 - `baseLeftHandRotation` : Vector3 <br>
   The Left Saber Rotation
 
 - `baseLeftHandLocalRotation` : Vector3 <br>
-  The Left Saber Local Rotation
+  The Left Saber Local Rotation (Dont use)
 
 - `baseLeftHandLocalScale` : Vector3 <br>
   The Left Saber Scale
@@ -66,13 +66,13 @@ ex:
   The Right Saber Position
 
 - `baseRightHandLocalPosition` : Vector3 <br>
-  The Right Saber Local Position
+  The Right Saber Local Position (Dont use)
 
 - `baseRightHandRotation` : Vector3 <br>
   The Right Saber Rotation
 
 - `baseRightHandLocalRotation` : Vector3 <br>
-  The Right Saber Local Rotation
+  The Right Saber Local Rotation (Dont use)
 
 - `baseRightHandLocalScale` : Vector3 <br>
   The Right Saber Scale
@@ -89,22 +89,22 @@ ex:
   Returns the Walls Color
 
 - `baseSaberAColor` : Vector3 (RGB)<br>
-  The Left Saber Color
+  The Left/Red Saber Color
 
 - `baseSaberBColor` : Vector3 (RGB)<br>
-  The Right Saber Color
+  The Right/Blue Saber Color
 
 - `baseEnvironmentColor0` : Vector3 (RGB)<br>
-  The Left Laser Color
+  The Left/Red Laser Color
 
 - `baseEnvironmentColor1` : Vector3 (RGB)<br>
-  The Right Lase Color
+  The Right/Blue Lase Color
 
 - `baseEnvironmentColor0Boost` : Vector3 (RGB)<br>
-  The Left Laser Boost Color
+  The Left/Red Laser Boost Color
 
 - `baseEnvironmentColor1Boost` : Vector3 (RGB)<br>
-  The Right Laser Boost Color
+  The Right/Blue Laser Boost Color
 
 - `baseEnvironmentColorWBoost` : Vector3 (RGB)<br>
   The White Laser Boost Color
