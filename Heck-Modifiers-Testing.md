@@ -31,7 +31,7 @@ ex:
 }
 ```
 
-Player Transform
+### Player Transform
 - `baseHeadPosition` : Vector3 <br>
   Returns the players HMD Position (World Space)
 
@@ -78,7 +78,7 @@ Player Transform
   Returns the Right Saber Scale
 
 
-Color
+### Color
 - `baseNote0Color` : Vector3 (RGB)<br>
   Returns the Left Note Color
 
@@ -110,7 +110,7 @@ Color
   Returns the White Laser Boost Color
 
 
-Scoring (Floats are 4 point precision)
+### Scoring (Floats are 4 point precision)
 - `baseCombo` : Int <br>
   Returns the players combo
   
