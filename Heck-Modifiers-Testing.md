@@ -143,7 +143,7 @@ ex:
 
 
 ## Swizzling
-Swizzling is a technique commonly seen in graphics programming. It allows users to arrange components of a vector to create a new vector. We can use this in the same exact way with base properties!
+Swizzling is a technique commonly seen in graphics programming. It is used the same way here to arrange components of a Base Property Vector into a new vector to be used in any animation!
 <br>
 Example:
 
@@ -152,6 +152,8 @@ Where `"baseHeadLocalPosition"` = `[0, 1, 2]`
 `"baseHeadLocalPosition.zyx"` = `[2, 1, 0]`
 
 As you can see, `baseHeadLocalPosition.zyx` references the `zyx` components of `baseHeadLocalPosition`, mirroring the X and Z values
+
+<hr>
 
 You can also do this with color (Still uses .xyzw for RGBA):
 
@@ -162,13 +164,13 @@ Where `"baseSaberAColor"` = `[0.1, 0.2, 0.3, 0.4]`
 In this example, `"baseSaberAColor.zwyx"` references `"baseSaberAColor"` and rearranges `"baseSaberAColor"` components. (".xyzw" -> ".zwyx" OR "rgba" -> "bagr")
 
 
-Even modifiers that are only floats can be used with swizzling, as Heck stores all of those as float arrays! However, because they are only 1-length arrays; y and z are NOT valid... It must be x.
+Even modifiers that are only floats can be used with swizzling, as Heck stores all these properties as float arrays! However, because they are only 1-length arrays; y and z are NOT valid... It must be x.
 
 
 ## Smoothing
-Heck also provides smoothing to base properties. This is helpful for many cases if you are tracking any player property such as the head or sabers. Smoothing out their transform can make effects look alot cleaner. 
+Heck also provides smoothing to base properties. This is helpful for many cases if you are tracking any player property such as the head or sabers. Smoothing out their transform can make effects look cleaner. 
 
-You can implement this very easily into any property, just simply add `.s` to the end of the property string, and specify a number from 10 to 1 (10 being low smooth, 1 being very high smooth).
+You can implement this easily into any base property definition, simply add `.s` to the end of any transform property string, then specify a number from 1 to 10 (1 being very high smooth, 10 being low smooth).
 
 Ex: `"baseLeftSaberPosition.s5"` Medium Smoothing.
 # Examples:
@@ -185,7 +187,6 @@ Ex: `"baseLeftSaberPosition.s5"` Medium Smoothing.
 // Where "baseSongTime" = 10.3012
 // position: [10.3012, 10.3012, 10.3012]
 ```
-
 
 ```json
 {
