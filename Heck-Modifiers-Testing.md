@@ -36,13 +36,13 @@ ex:
   The players HMD Position
 
 - `baseHeadLocalPosition` : Vector3 <br>
-  The players HMD Position in (Dont use)
+  The players HMD Position in (VR Only)
 
 - `baseHeadRotation` : Vector3 <br>
   The players HMD World Rotation
 
 - `baseHeadLocalRotation` : Vector3 <br>
-  The players HMD Local Rotation (Dont use)
+  The players HMD Local Rotation (VR Only)
 
 - `baseHeadLocalScale` : Vector3 <br>
   The players HMD Local Scale
@@ -51,13 +51,13 @@ ex:
   The Left Saber Position
 
 - `baseLeftHandLocalPosition` : Vector3 <br>
-  The Left Saber Local Position (Dont use)
+  The Left Saber Local Position (VR Only, Currently unavailable)
 
 - `baseLeftHandRotation` : Vector3 <br>
   The Left Saber Rotation
 
 - `baseLeftHandLocalRotation` : Vector3 <br>
-  The Left Saber Local Rotation (Dont use)
+  The Left Saber Local Rotation (VR Only, Currently unavailable)
 
 - `baseLeftHandLocalScale` : Vector3 <br>
   The Left Saber Scale
@@ -66,13 +66,13 @@ ex:
   The Right Saber Position
 
 - `baseRightHandLocalPosition` : Vector3 <br>
-  The Right Saber Local Position (Dont use)
+  The Right Saber Local Position (VR Only, Currently unavailable)
 
 - `baseRightHandRotation` : Vector3 <br>
   The Right Saber Rotation
 
 - `baseRightHandLocalRotation` : Vector3 <br>
-  The Right Saber Local Rotation (Dont use)
+  The Right Saber Local Rotation (VR Only, Currently unavailable)
 
 - `baseRightHandLocalScale` : Vector3 <br>
   The Right Saber Scale
