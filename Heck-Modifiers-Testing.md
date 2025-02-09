@@ -51,13 +51,13 @@ ex:
   The Left Saber Position
 
 - `baseLeftHandLocalPosition` : Vector3 <br>
-  The Left Saber Local Position (VR Only, Currently unavailable)
+  The Left Saber Local Position (VR Only)
 
 - `baseLeftHandRotation` : Vector3 <br>
   The Left Saber Rotation
 
 - `baseLeftHandLocalRotation` : Vector3 <br>
-  The Left Saber Local Rotation (VR Only, Currently unavailable)
+  The Left Saber Local Rotation (VR Only)
 
 - `baseLeftHandLocalScale` : Vector3 <br>
   The Left Saber Scale
@@ -66,13 +66,13 @@ ex:
   The Right Saber Position
 
 - `baseRightHandLocalPosition` : Vector3 <br>
-  The Right Saber Local Position (VR Only, Currently unavailable)
+  The Right Saber Local Position (VR Only)
 
 - `baseRightHandRotation` : Vector3 <br>
   The Right Saber Rotation
 
 - `baseRightHandLocalRotation` : Vector3 <br>
-  The Right Saber Local Rotation (VR Only, Currently unavailable)
+  The Right Saber Local Rotation (VR Only)
 
 - `baseRightHandLocalScale` : Vector3 <br>
   The Right Saber Scale
