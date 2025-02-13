@@ -7,7 +7,7 @@ This page covers everything about Environments! From lighting to full-on custom 
 Ever want to add a couple of extra lasers to an environment? Do you not like the Timbaland logo? Did you ever want to create a fully custom environment? Having environment knowledge is one of the basic skills that makes you an amazing map creator... Well, you're in luck! This page will provide as much information as your tiny or big brain can handle!
 
 ## Environment (Chroma) IDs
-One of the main things you must learn when modifying environments is the basic understanding of how objects in Beatsaber can be modified. We do this by their ID. IDs are created by the Chroma mod so you can use the IDs to modify the object the ID represents, properties that you can modify are [here](https://github.com/Aeroluna/Heck/wiki/Environment#environment-enhancement).
+One of the main things you must learn when modifying environments is the basic understanding of how objects in Beatsaber can be modified. We do this by their ID. IDs are created by the Chroma mod so you can use the IDs to modify the object the ID represents, properties that you can modify are [here](https://heck.aeroluna.dev/environment/environment/#environment-enhancements).
 
 ### Chroma ID Structure
 Chroma IDs may seem complicated for some at first, but rest assured they are incredibly easy to read. Here is an example with an explanation:
@@ -39,7 +39,7 @@ For starters, let's explain the structure of the Environment array in the diffic
   ]
 ```
 
-The environment array in the difficulty file contains all environment enhancement actions. In the example above, you may see some properties (id, lookupMethod, and scale). All properties are defined in the [Environment section of the heck wiki](https://github.com/Aeroluna/Heck/wiki/Environment#environment-enhancement). 
+The environment array in the difficulty file contains all environment enhancement actions. In the example above, you may see some properties (id, lookupMethod, and scale). All properties are defined in the [Environment section of the heck wiki](https://heck.aeroluna.dev/environment/environment/#adding-commands). 
 
 This example finds the object that ID ```^.*\\[\\d*[13579]\\]BigTrackLaneRing\\(Clone\\)$``` represents using Regex, and sets its scale on all axis by 0.1.
 
@@ -63,7 +63,7 @@ Below are some definitions and examples for the 5 different lookup methods using
 <hr>
 
 ## Components
-Ever wonder how lights get their IDs and Types.. or how some lights may have more or less bloom than others, or even how fog is controlled? Components are all behind it! (Components are fairly limited at this time to 3 components listed on the [Heck wiki](https://github.com/Aeroluna/Heck/wiki/Environment#components). We will go through and explain all 3).
+Ever wonder how lights get their IDs and Types.. or how some lights may have more or less bloom than others, or even how fog is controlled? Components are all behind it! (Components are fairly limited at this time to 3 components listed on the [Heck wiki](https://heck.aeroluna.dev/environment/environment/#components). We will go through and explain all 3).
 
 If components specifically in Beatsaber seem confusing to you right now, think about components as branches of a Gameobject, and that branch contains values that control an aspect of the Gameobject in some way. For example, the `BloomFogEnvironment` component located only on the `Environment` parent Gameobject contains values that control the environment's fog (Attenuation, Height, StartY, and Offset). 
 
@@ -92,4 +92,4 @@ Example: A duplicated laser with ID 100 and type 3, with a bloom multiplier of 3
 }
 ```
 
-Ever want to animate the fog attenuation? Or do you want to slowly increase a lasers colorAlphaMultiplier over time? You can do that by animating components using the [AnimateComponent](https://github.com/Aeroluna/Heck/wiki/Animation#animatecomponent) custom event (Only requires chroma!)
+Ever want to animate the fog attenuation? Or do you want to slowly increase a lasers colorAlphaMultiplier over time? You can do that by animating components using the [AnimateComponent](https://heck.aeroluna.dev/animation/additional-events/#animatecomponent) custom event (Only requires chroma!)
