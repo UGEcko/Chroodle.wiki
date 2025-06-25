@@ -1,7 +1,7 @@
 ## ReMapper Troubleshooting
-Get an error in your terminal when running your ReMapper script and you don't know what it means?
+Get an error in your terminal when running your ReMapper script and you don't know what it means? Scroll through this page and see if you can spot a solution for your issue!
 
-Before reaching out to support, please scroll through these scenarios where you may encounter the issue and a potential solution will be provided.
+READ: Before reaching out to support, please scroll through these scenarios where you may encounter the issue and a potential solution will be provided.
 <br> If the issue still persists, please feel free reach out for support in the Heck discord server, or Swifters discord server!
 
 [Heck Server](https://discord.gg/rrZf3kapeh)
