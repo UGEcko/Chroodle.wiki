@@ -17,6 +17,7 @@ Currently, errors are divided between occurances in ReMapper and the in-game log
 <details>
 
 <summary>"Expected double-quoted property in JSON"</summary>
+<hr>
 
 ### Log snippet:
 
@@ -56,6 +57,8 @@ _While this can happen to any JSON file, the log gives us partial information to
 **Note: If you are using Visual Studio Code, it *should* highlight the affected file AND property.**
 
 Lastly, replace any single quotes with double quotes: [``' -> "``].
+
+<hr>
 
 </details>
 
