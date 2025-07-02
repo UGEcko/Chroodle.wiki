@@ -1,5 +1,5 @@
-## ReMapper Troubleshooting
-Get an error in your terminal when running your ReMapper script and you don't know what it means? Scroll through this page and see if you can spot a solution for your issue!
+## Heck Troubleshooting
+Get an error from Heck in the verbose log in-game or your terminal when running ReMapper and you don't know what it means? Scroll through this page and see if you can spot a solution for your issue!
 
 READ: Before reaching out to support, please scroll through these scenarios where you may encounter the issue and a potential solution will be provided.
 <br> If the issue still persists, please feel free reach out for support in the Heck discord server, or Swifters discord server!
@@ -11,7 +11,9 @@ READ: Before reaching out to support, please scroll through these scenarios wher
 <hr>
 
 # Errors
+Currently, errors are divided between occurances in ReMapper and the in-game log concerning the Heck Suite (Noodle Extensions, Chroma, etc..)
 
+## ReMapper
 <details>
 
 <summary>"Expected double-quoted property in JSON"</summary>
@@ -56,3 +58,5 @@ _While this can happen to any JSON file, the log gives us partial information to
 Lastly, replace any single quotes with double quotes: [``' -> "``].
 
 </details>
+
+## Heck
