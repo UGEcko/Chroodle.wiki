@@ -1,127 +1,197 @@
 # Runtime Unity Editor 
-Runtime Unity Editor (Commonly referred to as RUE) is essentially [Unity Explorer](https://github.com/sinai-dev/UnityExplorer), but ported over to be supported by BSIPA. 
+`An In-game inspector, editor and interactive console for applications made with Unity3D game engine. It's designed for debugging and modding Unity games, but can also be used as a universal trainer.`
 
-RUE can be used to interact with objects in the current scene, like a hierarchy.
+---
 
-Here are some of the features of RUE that will be covered:
-- Modifying GameObject transform
-- Destroying / Changing activity of GameObjects
-- Inspecting / Modifying components of GameObjects
+### Looking for something more modern?
 
-RUE is made up of **modules**. For this page, we will only be covering the `Object Browser`, and `Inspector` modules . Aswell as any small/extra features.
+If you're looking for a **more powerful and modern tool**, check out [**Unity Explorer**](https://cdn.discordapp.com/attachments/864240224400572467/1314041476807655475/UnityExplorer.zip?ex=6866863d&is=686534bd&hm=328e64ba021b77daf44f690792a4f7bbd6acc9b732faa6ba9ff2ec2807c07f6c&) (Ported to BSIPA.. Originally Developed by Sinai.)
 
-PSA: This repo was made specifically for noodle and chroma, so not ALL features that RUE offers will be covered, just in-depth explainations of the most helpful features.
+For beatsaber applications, it offers a more intuitive UI all over, and allows you to navigate scenes more efficiently.
+
+> RUE is still useful and works well with Beat Saber, especially if you're using mods like Chroma or Noodle.  
+> This guide focuses on **Runtime Unity Editor (RUE)** for those sticking with that workflow, however both aren't much different.
+
+---
+
+When applied to BeatSaber; RUE can be used to interact with objects in loaded scenes.
+
+### Features Covered
+
+- Modifying GameObject transform  
+- Destroying / Changing activity of GameObjects  
+- Inspecting / Modifying components of GameObjects  
+
+> RUE is made up of **modules**.  
+> For this page, we will only be covering the `Object Browser` and `Inspector` modules, along with small/extra features.
+
+> **PSA:** This repo was specifically made with Chroma and Noodle in mind, so not *all* features that RUE offers will be covered—just in-depth explanations of the most helpful features.
+
+---
 
 ## Installation
 
-The installation process of RUE is no different of a plugin installation for BeatSaber.
+> **Note:** While you can refer to the [Official repo](https://github.com/ManlyMarco/RuntimeUnityEditor) for further documentation, you cannot install the repo version as it’s designed for other mod loaders like MelonLoader. We use BSIPA.
 
-Simply grab the RUE zip file from the [BSMG Discord pc-mod-dev channel](https://discord.com/channels/441805394323439646/443146108420620318/1234067170040741938). Open the zip, and drag both of the folders (Libs and Plugins) into your BeatSaber root folder. This will add the contents of both folders into your Libs and Plugins folder.
+The installation process of RUE is the same as a typical BeatSaber plugin:
 
-And that's it! Run up BeatSaber, and move on to the next section below to get started with navigation of RUE!
+1. Download the RUE `.zip` file from the [BSMG Discord `pc-mod-dev` channel](https://discord.com/channels/441805394323439646/443146108420620318/1234067170040741938).
+2. Open the zip, and drag both `Libs` and `Plugins` folders into your BeatSaber root folder.
+3. Done! Launch BeatSaber and move on to the **Navigation** section below.
 
-<hr>
+---
 
 # Navigation
 
-For starters, to open RUE, hit the G key when loaded into a scene. This will open the RUE UI. It *may* or *may not* have some tabs open. 
+To open RUE, press the `G` key while in a loaded scene. This opens the RUE UI (it may have some tabs already open).
 
-Our main focus currently is the UI at the bottom. This shows all of our modules that RUE offers. More to the right you can see some additional toggles and tools. Right now, we will cover Time, then cover the modules.
+Focus on the bottom UI area — this displays all the available RUE modules. Toward the right are additional toggles and tools.
 
+We’ll start with **Time**, then cover the key modules.
+
+---
 
 ## Time
-`Time` is a neat feature that RUE offers that lets you manipulate the time of the unity scene. Play around with the number! You may notice higher values **increase** the speed of animations, and **lower** values do the opposite making them slower. 
 
-You may also notice two buttons. One being a `>` symbol, and another being a pause symbol. The `>` button will reset the time to default (being `1.00`), and the pause button will simply change the time to 0 (Pausing time). However, you cant click the pause button again, instead, hit the `>` button to reset Time back to 1.
+`Time` allows you to manipulate the Unity scene's timescale.
 
-**One thing to note is that `Time` will NOT change the speed of songs/maps.**
+- Higher values = **faster** animations and movement  
+- Lower values = **slower** animations and movement  
 
+Two buttons are included:  
+- `>` resets time to `1.00`  
+- ⏸️ Sets time to `0` (pauses time) — press `>` to unpause
+
+> **Note:** `Time` does *not* affect the speed of songs/maps.
+
+---
 
 ## Modules
 
-As mentioned before, there are many modules that are included with RUE: Clipboard, Inspector, Object Browser, Profile, REPL Console, and Viewer. However we will only be covering the `Object Browser` and the `Inspector`.
+RUE includes several modules: Clipboard, Inspector, Object Browser, Profile, REPL Console, Viewer.
+
+We’ll only cover the **[Object Browser](https://github.com/UGEcko/Chroodle/wiki/Runtime-Unity-Editor-(RUE)#object-browser)** and **[Inspector](https://github.com/UGEcko/Chroodle/wiki/Runtime-Unity-Editor-(RUE)#inspector)**.
+
+---
 
 ### Object Browser
-Starting with the Object Browser. (If you are familiar with unity, the Object Browser is basically a Runtime Hierarchy).
 
-Not only does the Object Browser list all objects in the Scene, you also have the ability to move objects transform (Position/LocalPosition,Scale, rotation/LocalRotation). You are also able to view the active components on selected GameObjects. (Later we will cover the Inspector, which lets you Inspect and Modify the properties of these components).
+> Think of it like a runtime Hierarchy window from Unity.
 
-The Anatomy of the Object Browser:
+- Lists **all** GameObjects in the scene  
+- Allows editing of transform properties (Position, Scale, Rotation, etc.)  
+- Lets you view and later modify components (via the Inspector)  
+
+#### Object Browser Anatomy
 
 ![ObjectBrowser_img](https://github.com/user-attachments/assets/905f109f-026c-4366-b267-f9e0e916b54a)
 
+---
 
-Lets start with the `Yellow` Section. This houses the search options. You have your textbox, and some search specifics like **Names, Components, ~~Properties~~, and ~~Statics~~**. For most of the time, you will be using Names (Default). However, if you want to find a specific component in all of the objects; click on the `Components` button to filter all GameObjects that only have the specified Component.
+#### 🟨 Yellow Section – Search
 
-The `Clear` button clears the textbox and returns the Object Browser to its default state. The `Dump Obj` button is irrelevant.
+- Textbox + filter options:  
+  - **Names** *(default)*  
+  - **Components** (search by specific component type)  
+  - ~~Properties~~ and ~~Statics~~ *(not relevant)*  
+- `Clear` — resets search  
+- `Dump Obj` — not used
 
-<hr>
+---
 
-Moving on to the `Green` Section. This is the list that shows all of the GameObjects in the scene. You can select GameObjects by simply clicking on them. Some GameObjects that have a grey box next to them means they are parenting another GameObject; click the grey box to view the children inside of the parent GameObject. If a GameObject is greyed out, it means its not currently active. And selected objects will be blue.
+#### 🟩 Green Section – Object List
 
-There are some functions when you right click on the object, however the relevent ones are also found in the next section so it will just be covered there.
+- Displays all GameObjects  
+- Click to select an object  
+- Grey box = expandable parent object  
+- Greyed-out object = inactive  
+- Selected = highlighted blue  
+- Right-click = context menu (mostly duplicated in Red section)
 
-<hr>
+---
 
-Next up is the `Red` Section. This represents the selected GameObjects transform properties. The objects transform properties includes its **activity status**, and its **Position, LocalPosition, LossyScale, LocalScale, EulerAngles, and LocalEulerAngles.** You may also notice an `Inspect` Button, aswell as an `X` button. The X button **destroys** the GameObject, while the Inspect button sends the object into the `Inspector` tab, which will be covered later.
+#### 🟥 Red Section – Transform Properties
 
-_Admittedly the rotation sliders are rather finicky_. However the rest should be fine.
+Shows properties of the selected GameObject:
 
-<hr>
+- Activity status  
+- Position, LocalPosition  
+- Scale (LossyScale, LocalScale)  
+- Rotation (EulerAngles, LocalEulerAngles)  
+- `Inspect` button — sends object to Inspector  
+- `X` button — destroys the GameObject  
 
-Lastly, the final boss is the `Cyan` Section. This section simply lists all components of the selected GameObject. Click on one of the components to send it to the `Inspector` to **inspect and/or modify**. If the GameObject has an absurd amount of components, RUE conveniently provides a search bar that functions the same way as the main search bar.
+> *Note:* Rotation sliders may behave strangely.
 
-<hr>
+---
+
+#### 🟦 Cyan Section – Components
+
+- Lists all components on the selected GameObject  
+- Click a component to open it in the **Inspector**  
+- Includes a searchable field like the main search bar
+
+---
 
 ### Inspector
 
-The inspector lets you **inspect and modify** properties of specific aspects of an OBJECT. This means both GameObjects and Components. For example, you can modify the `BloomFogEnvironment` properties, like attenuation.
+Used to **inspect and modify** GameObjects or their components.
 
-The Anatomy of the Inspector: 
+You can change things like `BloomFogEnvironment` attenuation, and more.
+
+#### Inspector Anatomy
 
 ![Inspector_img](https://github.com/user-attachments/assets/cc93e8e0-1d6d-4906-a689-a1e1fc203d2c)
 
+---
 
-Starting off with the `Red` Section. This section holds all of the filters of everything that is listed in the view. You may have noticed there is another textbox, aswell as some checkboxes. These checkboxes are pretty irrelevant to any chroma/noodle. However, the `Only Declared` checkbox may help you filter out likely useless properties to find more important properties.
+#### 🟥 Red Section – Filters
 
-The only other filter checkmark that *may* have significance is `Fields`, an example of a field is shown below: 
+- Textbox + checkboxes  
+- `Only Declared` — filters out likely useless properties  
+- `Fields` — may be relevant (example shown below)
 
-<hr>
+---
 
-Moving on to the `Green` Section. The lighter area is your tabs, which represent different GameObjects/components, or you can chose to send members to another tab. This is good for organization if you are managing more than one object. The darker area is your active member list. Think of the tabs being the parent object, and these being the children.
+#### 🟩 Green Section – Tabs & Member List
 
-If a tab is a GameObject and you are modifying a component, that component will be in this list. As you go deeper into the member, it will provide a "path" with buttons. Currently selected tabs/members are shaded blue.
+- Tabs represent selected GameObjects/components  
+- Member list shows deeper inspected objects  
+- Tabs = parent  
+- Members = children  
+- Selected tabs/members = blue  
+- Use tabs to organize multiple inspections
 
-<hr>
+---
 
-Lastly there is the `Orange` Section. This is where all the magic happens. This view lets you inspect and modify any properties or parameters to an object. Each property is split into 3 things; Value/Return type, Member name, and Value.
+#### 🟧 Orange Section – Property View
 
-The value/return type is the type of the property. The Member name is the name of the property. And the Value is the value of the property. If you are familiar with C# then this may provide deeper understanding:
+Where all modifications are made:
 
-![image](https://github.com/user-attachments/assets/1fa06450-c59c-45e4-949a-f80961926e80)
+- **Value/Return Type** — data type of property  
+- **Member Name** — name of the field/property  
+- **Value** — current value you can modify
 
-Is equivalent to: 
+Example:
 
 ```csharp
 bool active = true;
 ```
 
-Lastly, member names that may appear as buttons are `fields`. Click these to **inspect** their properties. 
+Appears in Inspector as:
 
-One example of a useful field is `_bloomFog`:
+- Type: `bool`  
+- Member Name: `active`  
+- Value: `true`
+
+Fields can appear as buttons — click to inspect deeper.
+
+Example of a useful field: `_bloomFog`
+
 ![image](https://github.com/user-attachments/assets/77db54a7-d87b-47bd-ab18-44a385b5f516)
 
-(The `_bloomFog` field lets you modify the fog properties in-game).
+This lets you modify fog settings in-game.
 
-
-<hr>
+---
 
 That about covers the installation and basics for RUE! Please reach out if you have any additions or recommendations for this page or any others. Thank you!
-
-
-
-
-
-
-
-
