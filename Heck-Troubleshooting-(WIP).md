@@ -6,7 +6,7 @@ READ: Before reaching out to support, please scroll through these scenarios wher
 
 [Heck Server](https://discord.gg/rrZf3kapeh)
 <br>
-[Swifters Server](https://discord.gg/rDNuHgWbBT)
+[Swifters Server](https://discord.gg/rDNuHgWbBT) (More niche for ReMapper users, but still open to Heck support)
 
 <hr>
 
